@@ -1,0 +1,267 @@
+Delivery Tracking System
+
+A desktop-based Delivery Tracking System developed using Java Swing and MySQL with JDBC connectivity. This project is designed to manage delivery operations such as customer orders, delivery assignments, tracking, and admin management through a simple graphical user interface.
+
+
+---
+
+Project Overview
+
+This project helps in managing and tracking delivery orders in an organized way. It provides separate functionalities for admin management, customer order handling, and delivery status updates.
+
+The application is developed using:
+
+Java Swing for GUI
+
+Java JDBC for database connectivity
+
+MySQL for database management
+
+
+
+---
+
+Features:
+
+User Features
+
+User Login System
+
+User Registration / Sign Up
+
+Place Delivery Orders
+
+View Order Details
+
+Track Delivery Status
+
+
+Admin Features
+
+Admin Login
+
+View All Orders
+
+Assign Deliveries
+
+Update Delivery Status
+
+Manage Customers and Orders
+
+
+Delivery Management Features
+
+Order Assignment
+
+Delivery Status Tracking
+
+Order Information Management
+
+Database Connectivity with MySQL
+
+
+
+---
+
+Technologies Used
+
+Technology	Purpose
+
+Java	Core Programming Language
+Java Swing	GUI Development
+JDBC	Database Connectivity
+MySQL	Database Management
+NetBeans / Eclipse	IDE
+
+
+
+---
+
+Project Structure
+
+DeliveryTrackingSystem/
+│
+├── src/
+│   ├── DeliveryTrackingSystem.java
+│
+├── database/
+│   └── delivery_system.sql
+│
+└── README.md
+
+
+---
+
+Database Setup
+
+Step 1: Install MySQL
+
+Install MySQL Server and MySQL Workbench.
+
+Step 2: Create Database
+
+CREATE DATABASE delivery_system;
+
+Step 3: Use Database
+
+USE delivery_system;
+
+Step 4: Create Required Tables
+
+Create all required tables such as:
+
+Customer
+
+admin
+
+orders
+
+agents
+
+
+
+---
+
+JDBC Connection Example
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBConnection {
+
+    public static Connection getConnection() {
+
+        Connection con = null;
+
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+
+            con = DriverManager.getConnection(
+                "jdbc:mysql://localhost:3306/delivery_system",
+                "root",
+                "your_password"
+            );
+
+        } catch(Exception e) {
+            e.printStackTrace();
+        }
+
+        return con;
+    }
+}
+
+
+---
+
+How to Run the Project
+
+Step 1
+
+Clone the repository:
+
+git clone https://github.com/your-username/your-repository-name.git
+
+Step 2
+
+Open the project in NetBeans or Eclipse.
+
+Step 3
+
+Add MySQL JDBC Connector Jar file.
+
+Example:
+
+mysql-connector-j.jar
+
+Step 4
+
+Configure database username and password inside:
+
+DBConnection.java
+
+Step 5
+
+Run the project from:
+
+LoginFrame.java
+
+
+---
+
+Screens Included
+
+The project contains:
+
+Login Screen
+
+Sign Up Screen
+
+Admin Dashboard
+
+Order Management Panel
+
+Delivery Tracking Panel
+
+
+
+---
+
+Learning Outcomes
+
+Through this project, the following concepts were practiced:
+
+Java Swing GUI Development
+
+Event Handling in Java
+
+JDBC Connectivity
+
+MySQL Database Operations
+
+CRUD Operations
+
+Desktop Application Development
+
+
+
+---
+
+Future Improvements
+
+Some future improvements that can be added:
+
+Real-time delivery tracking
+
+Email notifications
+
+Payment integration
+
+Mobile application version
+
+Better UI design
+
+Report generation
+
+
+
+---
+
+Author
+
+Developed by Amy
+
+
+---
+
+GitHub Repository
+
+After uploading the project to GitHub, replace the repository link below:
+
+https://github.com/your-username/your-repository-name
+
+
+---
+
+License
+
+This project is created for learning and educational purposes.
